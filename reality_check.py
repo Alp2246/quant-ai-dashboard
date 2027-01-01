@@ -34,7 +34,7 @@ OVERFIT_UNTRUSTED_GAP = 0.15
 # Kardes proje (aleabito_monitor) koprusu — env ile degistirilebilir
 BRIDGE_DIR = Path(os.getenv(
     "ALEABITO_DATA_DIR",
-    r"C:\Users\oalpe\Desktop\fpga_1_main\fpga_1-main\aleabito_monitor\data",
+    r"C:\Programlarim\aleabito_monitor\data",
 ))
 
 
